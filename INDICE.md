@@ -9,6 +9,13 @@
 - `Practica 1/` a `Practica 5/`
 - `Parciales/`
 
+## Parciales
+
+- [Carpeta de parciales](Parciales/)
+- [Parcial 22-10-2022 (PDF)](Parciales/22-10-2022/parcial%2022_10_2022.pdf)
+- [Parcial 22-10-2022 (foto)](Parciales/22-10-2022/parcial.jpg)
+- [Foto 2023-10-22](Parciales/Imagen%20de%20WhatsApp%202023-10-22%20a%20las%2011.05.39_3023b4fe.jpg)
+
 ## Correlativas
 
 - `SI107` — Taller de Programación — [UNLP-INFORMATICA](https://github.com/Kelisei/UNLP-INFORMATICA-1erA-o-Algoritmos-y-resoluciones/blob/main/INDICE.md)
