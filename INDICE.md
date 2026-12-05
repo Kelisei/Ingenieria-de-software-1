@@ -4,10 +4,17 @@
 
 [← Índice central](https://github.com/Kelisei/facultad#plan-2021) · [README del repo](README.md)
 
-## Contenido del repo
+## Teoría
 
-- `Practica 1/` a `Practica 5/`
-- `Parciales/`
+- [Clase 4 - DTE](ING%20I%202023%20Clase%204%20DTE.pptx)
+
+## Prácticas
+
+- [Práctica 1](Practica%201/)
+- [Práctica 2](Practica%202/)
+- [Práctica 3](Practica%203/)
+- [Práctica 4](Practica%204/)
+- [Práctica 5](Practica%205/)
 
 ## Parciales
 
