@@ -15,6 +15,6 @@
 
 ## Es correlativa de
 
-- `SI302` — Ingeniería de Software 2 — [3er · Ingeniería 2](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre1/Ingenieria2)
-- `S0406` — Ingeniería de Software 3 — [4to · INGE3](https://github.com/Kelisei/4to-anio-unlp-sistemas/tree/main/INGE3)
+- `SI302` — Ingeniería de Software 2 — [3er · Ingeniería 2](https://github.com/Kelisei/3er-anio-unlp/blob/main/Semestre1/Ingenieria2/INDICE.md)
+- `S0406` — Ingeniería de Software 3 — [4to · INGE3](https://github.com/Kelisei/4to-anio-unlp-sistemas/blob/main/INGE3/INDICE.md)
 - `S0410` — Sistemas y Organizaciones — [SyO](https://github.com/Kelisei/SyO/blob/main/INDICE.md)
